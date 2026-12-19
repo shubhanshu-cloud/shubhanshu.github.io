@@ -3,52 +3,206 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Shubhanshu — Cloud Infrastructure &amp; AI on AWS</title>
-<meta name="description" content="Writing on cloud infrastructure, automation, governance, and AI agents on AWS.">
+<title>Shubhanshu Jain | AWS infrastructure, Terraform and AI on AWS</title>
+<meta name="description" content="Shubhanshu Jain builds AWS landing zones, networking and Terraform infrastructure, and AI tooling on Amazon Bedrock. 15 years in IT, about 7 on AWS.">
+<meta property="og:title" content="Shubhanshu Jain | AWS infrastructure, Terraform and AI on AWS">
+<meta property="og:description" content="AWS landing zones, networking and Terraform, with AI tooling on Amazon Bedrock.">
+<meta property="og:url" content="https://shubhanshu.cloud/">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0B1222">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Geist:wght@400..600&family=Geist+Mono:wght@400..600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="wrap">
 
-  <header class="site">
-    <a class="mark" href="/">shubhanshu.cloud</a>
-    <nav>
-      <a href="mailto:hello@shubhanshu.cloud">Contact</a>
-      <a href="https://github.com/shubhanshu-cloud" target="_blank" rel="noopener">GitHub</a>
+<header class="site">
+  <div class="bar">
+    <a class="mark" href="/"><span class="prompt">~/</span>shubhanshu.cloud</a>
+    <nav aria-label="Main">
+      <a href="#work">Work</a>
+      <a href="#services">Services</a>
+      <a href="#writing">Writing</a>
+      <a class="nav-cta" href="#contact">Contact</a>
     </nav>
-  </header>
+  </div>
+</header>
 
-  <div class="hero">
-    <h1>Cloud infrastructure and AI on AWS — from 15 years in enterprise IT.</h1>
-    <p class="lede">I write about building and running cloud systems — infrastructure, automation, and governance — and the AI agents now running on top of them, grounded in hands-on AWS work, not theory.</p>
+<main>
+
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="path">~/shubhanshu-jain <span class="caret" aria-hidden="true"></span></p>
+      <h1>AWS foundations, built properly. <span class="grad">Ready for AI.</span></h1>
+      <p class="lede">I'm Shubhanshu Jain. I set up multi-account AWS landing zones, networking and Terraform, and I build AI tooling on Amazon Bedrock and LangGraph on top of them. 15 years in IT, about 7 on AWS.</p>
+      <div class="actions">
+        <a class="btn" href="mailto:hello@shubhanshu.cloud">Email me</a>
+        <a class="btn ghost" href="#work">See my work</a>
+      </div>
+      <p class="avail"><span class="dot" aria-hidden="true"></span>Open to full-time roles and independent projects</p>
+    </div>
+
+    <figure class="term" aria-labelledby="term-cap">
+      <div class="term-top" aria-hidden="true">
+        <span></span><span></span><span></span>
+        <em>cloud-infra-agent</em>
+      </div>
+      <pre class="term-body" aria-hidden="true"><code><span class="ln"><b class="p">$</b> cloud-infra-agent "private S3 bucket for app logs"</span>
+<span class="ln"><i class="t">→</i> retrieve_patterns   <span class="ok">s3-private-bucket, tagging</span></span>
+<span class="ln"><i class="t">→</i> validate_terraform  <span class="ok">valid</span></span>
+<span class="ln"><i class="t">→</i> security_scan       <span class="ok">checkov, trivy: passed</span></span>
+<span class="ln"><i class="t">→</i> cost_estimate       <span class="ok">infracost: within limit</span></span>
+<span class="ln"><i class="g">✓</i> guardrail_check     <span class="hl">approve</span> <span class="dim">(no LLM)</span></span>
+<span class="ln dim">  Terraform ready for human review</span></code></pre>
+      <figcaption id="term-cap">An illustrative run of my <a href="https://github.com/shubhanshu-cloud/cloud-infra-agent" target="_blank" rel="noopener">cloud infra agent</a>: the model proposes Terraform, deterministic checks decide. Work in progress.</figcaption>
+    </figure>
+  </section>
+
+  <div class="stack" aria-label="Tools I work with">
+    <div class="stack-track">
+      <ul>
+        <li>AWS Organizations</li><li>Control Tower</li><li>Transit Gateway</li><li>Terraform</li><li>Amazon Bedrock</li><li>LangGraph</li><li>RAG</li><li>IAM Identity Center</li><li>GuardDuty</li><li>GitHub Actions</li><li>Lambda</li><li>FinOps</li>
+      </ul>
+      <ul aria-hidden="true">
+        <li>AWS Organizations</li><li>Control Tower</li><li>Transit Gateway</li><li>Terraform</li><li>Amazon Bedrock</li><li>LangGraph</li><li>RAG</li><li>IAM Identity Center</li><li>GuardDuty</li><li>GitHub Actions</li><li>Lambda</li><li>FinOps</li>
+      </ul>
+    </div>
   </div>
 
-  <div class="index-list">
-    <h2 class="section-label">Writing</h2>
+  <section class="sec" id="work">
+    <p class="path">~/work</p>
+    <h2>Things I've built</h2>
+    <p class="sec-lede">Open source on GitHub. Infrastructure first, with AI on AWS where it earns its place.</p>
 
-    <div class="post-row">
-      <a class="title" href="posts/cloud-infra-agent-architecture.html">Propose, Guard, Approve, Audit: Why an AI Cloud Agent Shouldn't Get to Touch Prod Alone</a>
-      <span class="date">2026</span>
+    <div class="cards">
+      <a class="card feature" href="https://github.com/shubhanshu-cloud/cloud-infra-agent" target="_blank" rel="noopener">
+        <span class="badge ai">AI agent</span>
+        <h3>Cloud infra agent</h3>
+        <p>Turns plain-language infrastructure requests into Terraform. Retrieval steers the model toward approved patterns; validation, security scans, cost estimates and a no-LLM guardrail decide what passes.</p>
+        <ul class="tags"><li>LangGraph</li><li>RAG</li><li>Checkov</li><li>Trivy</li><li>Infracost</li></ul>
+        <span class="meta">Work in progress</span>
+      </a>
+
+      <a class="card" href="https://github.com/shubhanshu-cloud/bedrock-code-gen" target="_blank" rel="noopener">
+        <span class="badge ai">AI on AWS</span>
+        <h3>Bedrock code-generation API</h3>
+        <p>An HTTP API that generates code with Amazon Bedrock and stores results in S3, deployed entirely with Terraform from my pinned modules.</p>
+        <ul class="tags"><li>Amazon Bedrock</li><li>API Gateway</li><li>Lambda</li><li>Terraform</li></ul>
+        <span class="meta">Proof of concept</span>
+      </a>
+
+      <a class="card" href="https://github.com/shubhanshu-cloud/bedrock-claims-poc" target="_blank" rel="noopener">
+        <span class="badge ai">AI on AWS</span>
+        <h3>Insurance claims with Bedrock</h3>
+        <p>Pulls claim documents from S3, retrieves matching policy clauses and uses Claude on Bedrock to extract fields and write an adjuster summary.</p>
+        <ul class="tags"><li>Amazon Bedrock</li><li>RAG</li><li>S3</li><li>Python</li></ul>
+        <span class="meta">Proof of concept</span>
+      </a>
+
+      <a class="card" href="https://github.com/shubhanshu-cloud/terraform-aws-landing-zone" target="_blank" rel="noopener">
+        <span class="badge">Infrastructure</span>
+        <h3>AWS landing zone in Terraform</h3>
+        <p>A secure multi-account setup: organizational units, log archive and audit accounts, Transit Gateway networking and baseline security controls.</p>
+        <ul class="tags"><li>Organizations</li><li>SCPs</li><li>Transit Gateway</li><li>GuardDuty</li></ul>
+        <span class="meta">Open source</span>
+      </a>
+
+      <a class="card" href="https://github.com/shubhanshu-cloud/terraform-modules" target="_blank" rel="noopener">
+        <span class="badge">Infrastructure</span>
+        <h3>Terraform modules</h3>
+        <p>Reusable modules that live environments call pinned to a git tag, so every deploy is repeatable.</p>
+        <ul class="tags"><li>Terraform</li><li>Version pinning</li></ul>
+        <span class="meta">Open source</span>
+      </a>
     </div>
+  </section>
 
-    <div class="post-row">
-      <a class="title" href="posts/finops-for-ai-workloads.html">FinOps for AI Workloads: Why Your Cloud Governance Needs to Change Before You Scale GenAI</a>
-      <span class="date">2026</span>
+  <section class="sec" id="services">
+    <p class="path">~/services</p>
+    <h2>What you can hire me for</h2>
+    <p class="sec-lede">Fixed-scope work with a written handover, quoted after a free 30-minute call.</p>
+
+    <div class="svc">
+      <div><h3>AWS account foundation</h3><p>Landing zones with Organizations or Control Tower, SCP guardrails, single sign-on through IAM Identity Center and central logging.</p></div>
+      <div><h3>AWS networking</h3><p>VPC design and IP plan, Transit Gateway hub-and-spoke, hybrid connectivity to on-premises and documented routing.</p></div>
+      <div><h3>Terraform for existing infrastructure</h3><p>Hand-built resources brought under Terraform, version-pinned modules, remote state and a GitHub Actions pipeline.</p></div>
+      <div><h3>Lift-and-shift migration</h3><p>Applications rehosted from on-premises to AWS, with the target environment in Terraform and cutover planning.</p></div>
+      <div><h3>AI-ready AWS environments</h3><p>A secure, Terraform-built setup for a team's first Amazon Bedrock pilot: IAM, networking, logging and cost limits.</p></div>
+      <div><h3>Cost and governance review</h3><p>Tagging standard, budgets and alerts, rightsizing and cleanup automation, with a report of what to fix first.</p></div>
     </div>
+  </section>
 
-    <div class="post-row">
-      <a class="title" href="posts/aws-genai-developer-professional-prep.html">How I Prepared for the AWS Certified Generative AI Developer Professional Exam</a>
-      <span class="date">2026</span>
+  <section class="sec" id="experience">
+    <p class="path">~/experience</p>
+    <h2>Teams I've delivered with</h2>
+    <ul class="clients">
+      <li>GlobalLogic</li><li>Capgemini</li><li>Infosys</li><li>Altimetrik</li><li>Oracle Financial Services</li>
+    </ul>
+    <div class="facts">
+      <p><strong>Regulated workloads.</strong> Built out a multi-account AWS environment for a US consumer-finance client, with Transit Gateway networking and security guardrails in Terraform.</p>
+      <p><strong>Team lead since 2015.</strong> Led teams of 6–7 engineers on AWS migrations for retail clients.</p>
+      <p><strong>Cost that drops.</strong> Lambda and Python cleanup automation, with rightsizing and tagging, contributed to a 20% cut in monthly AWS spend.</p>
     </div>
+  </section>
 
+  <section class="sec split" id="credentials">
+    <div>
+      <p class="path">~/certifications</p>
+      <h2>Certified</h2>
+      <ul class="certs">
+        <li><strong>AWS Solutions Architect – Professional</strong><span>Recertified 2026</span></li>
+        <li><strong>AWS Generative AI Developer – Professional</strong><span>2026</span></li>
+        <li><strong>Certified ScrumMaster</strong><span>2021</span></li>
+      </ul>
+    </div>
+    <div id="writing">
+      <p class="path">~/writing</p>
+      <h2>Writing</h2>
+      <ul class="posts">
+        <li><a href="posts/cloud-infra-agent-architecture.html">Propose, Guard, Approve, Audit: Why an AI Cloud Agent Shouldn't Get to Touch Prod Alone</a></li>
+        <li><a href="posts/finops-for-ai-workloads.html">FinOps for AI Workloads: Why Your Cloud Governance Needs to Change Before You Scale GenAI</a></li>
+        <li><a href="posts/aws-genai-developer-professional-prep.html">How I Prepared for the AWS Certified Generative AI Developer Professional Exam</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec closer" id="contact">
+    <p class="path">~/contact</p>
+    <h2>Have an AWS foundation to build, or fix?</h2>
+    <p class="sec-lede">Tell me what you're working with. Email is the quickest way to reach me.</p>
+    <div class="actions">
+      <a class="btn" href="mailto:hello@shubhanshu.cloud">hello@shubhanshu.cloud</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/shubhanshu-jain-34a40318" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn ghost" href="https://github.com/shubhanshu-cloud" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="bar">
+    <span><span class="prompt">~/</span>shubhanshu.cloud</span>
+    <span>© Shubhanshu Jain. Built on AWS knowledge, not hype.</span>
   </div>
+</footer>
 
-  <footer class="site">
-    &copy; Shubhanshu. Built on AWS knowledge, not hype.
-  </footer>
-
-</div>
+<script>
+  // Type the terminal lines in one by one, unless the visitor prefers reduced motion.
+  (function () {
+    var lines = document.querySelectorAll('.term .ln');
+    if (!lines.length || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    lines.forEach(function (l) { l.classList.add('wait'); });
+    var i = 0;
+    function next() {
+      if (i >= lines.length) return;
+      lines[i].classList.remove('wait');
+      lines[i].classList.add('show');
+      i++;
+      setTimeout(next, i === 1 ? 700 : 420);
+    }
+    setTimeout(next, 400);
+  })();
+</script>
 </body>
 </html>
